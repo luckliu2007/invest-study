@@ -101,6 +101,7 @@
   - FinanceBench（基于上市公司公开文件的问答评测，论文与数据）：https://arxiv.org/abs/2311.11944
   - 用大模型做历史回测的前视偏差：https://arxiv.org/abs/2309.17322 、按时间截断训练的 ChronoBERT / ChronoGPT：https://arxiv.org/abs/2502.21206
 - FinBERT 情绪模型：https://github.com/ProsusAI/finbert （2022 年后未更新，适合作为情绪分类基准）
+- awesome-trading-agents LLM 交易智能体索引（多智能体交易系统、研报助手、评测基准，以及行情 / 券商 MCP 与 Skills，中英双语，CC0；其中加密货币、预测市场相关分类不在本仓库推荐范围）：https://github.com/LLMQuant/awesome-trading-agents
 - Vibe-Trading 个人交易智能体工作台（支持 A 股/港股/美股/加密，含回测与 MCP）：https://github.com/HKUDS/Vibe-Trading
 - FinRobot 金融分析/研报生成智能体平台：https://github.com/AI4Finance-Foundation/FinRobot
 - TradingAgents 多智能体交易研究框架：https://github.com/TauricResearch/TradingAgents
