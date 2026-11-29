@@ -26,6 +26,7 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # 202/403：SSRN、GuruFocus、Class Central 等对爬虫返回挑战页，浏览器可正常访问
+          # github.com 的 blob 页面对 Actions 的匿名请求会间歇性返回 503（2026-11-29 起），改到 raw.githubusercontent.com 检查文件是否存在；读者看到的链接不变
           args: >-
             --verbose
             --no-progress
@@ -34,6 +35,7 @@ jobs:
             --timeout 25
             --max-retries 3
             --retry-wait-time 5
+            --remap '^https://github\.com/([^/]+)/([^/]+)/blob/(.+)$ https://raw.githubusercontent.com/$1/$2/$3'
             './**/*.md'
           fail: true
         env:

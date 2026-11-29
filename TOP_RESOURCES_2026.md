@@ -77,12 +77,12 @@
 
 ## 五、🧠 大师公开资源
 - Buffett 股东信：https://www.berkshirehathaway.com/letters/letters.html
-- Munger《穷查理宝典》在线版：https://www.stripe.press/poor-charlies-almanack
-- Buffett/Munger 股东大会视频档案：https://buffett.cnbc.com/
+- Munger《穷查理宝典》在线版：https://stripe.press/poor-charlies-almanack
+- Buffett/Munger 股东大会视频档案：https://buffett.cnbc.com/warren-buffett-archive
 - Dalio《原则》：https://www.principles.com/
 - Marks 备忘录：https://www.oaktreecapital.com/insights/memos
 - Greenblatt Magic Formula（神奇公式）官网：https://www.magicformulainvesting.com/
-- ARK 研究：https://ark-invest.com/research/
+- ARK 研究：https://www.ark-invest.com/research/
 - Bogle/Vanguard：https://investor.vanguard.com/investor-resources-education 与 https://boglecenter.net/
 
 ## 六、📰 博客 / 资讯 / 播客 / 简报
