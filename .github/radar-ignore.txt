@@ -24,3 +24,4 @@ NVIDIA-AI-Blueprints/portfolio-optimization
 Lee-xeo/Claude-Cage
 QuantJourneyOrg/quantjourney-bt
 MemeCalculate/moyin-creator
+ZhuLinsen/alphasift
