@@ -25,3 +25,5 @@ Lee-xeo/Claude-Cage
 QuantJourneyOrg/quantjourney-bt
 MemeCalculate/moyin-creator
 ZhuLinsen/alphasift
+# 2026-12-02：美股交易机器人（可接券商实盘）为主，附带 LLM 交易智能体基准；创建三周、单人维护，README 用自家回测收益宣传。大模型回测前视偏差已在 EVIDENCE_2026.md 第三节覆盖
+jackson-cmd/risk-aware-trading-agents
