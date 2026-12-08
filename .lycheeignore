@@ -14,3 +14,5 @@
 ^https?://fec\.mofcom\.gov\.cn
 # Kenneth French Data Library（达特茅斯 Tuck）：2026-11-16 起对自动化请求整站返回 404，浏览器访问正常（2026-11-17 核对）
 ^https://mba\.tuck\.dartmouth\.edu/pages/faculty/ken\.french/
+# NBER 官网：2026-12-08 起整站返回 503 first byte timeout（Fastly 等不到源站；当天 07:16 UTC 的定时检查还正常，10:15 起失败），浏览器同样打不开，属对方站点故障；恢复后删除本行
+^https?://(www\.)?nber\.org/
