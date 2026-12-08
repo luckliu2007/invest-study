@@ -1,0 +1,40 @@
+title: invest-study
+description: 投资研究 / 量化 / 基金实务 / AI 投研 / 企业投资的中文自学与培训仓库（不构成投资建议）
+lang: zh-CN
+theme: minima
+
+# GitHub Pages 项目页地址：https://luckliu2007.github.io/invest-study/
+# 在仓库 Settings → Pages 里选择“Deploy from a branch”、master 分支、/ (root) 即可启用；README.md 会作为首页。
+url: "https://luckliu2007.github.io"
+baseurl: "/invest-study"
+
+# 顶部导航只放几个主要页面，否则 minima 会把每个页面都放进导航
+header_pages:
+  - FULL_LEARNING_PATH.md
+  - TOP_RESOURCES_2026.md
+  - EVIDENCE_2026.md
+  - docs/ai_finance_playbook.md
+
+# 把 Markdown 里的 .md 相对链接转换成站内链接（GitHub Pages 默认已启用，此处显式声明）
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+relative_links:
+  enabled: true
+  collections: false
+
+# 代码、数据和运行产物不需要出现在网站上
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - tests/
+  - notebooks/
+  - data/
+  - reports/
+  - requirements*.txt
+  - pytest.ini
+
+markdown: kramdown

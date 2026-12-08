@@ -5,6 +5,8 @@
 [![Tests](https://img.shields.io/badge/tests-pytest-green.svg)](./tests)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
+**简体中文** · [English](README.en.md)
+
 > 投资研究 / 量化 / 基金实务 / **企业投资**的**系统性自学与团队培训仓库**。
 > 由交易分析团队基于公开资料持续维护，融合基本面、技术面、量化与 AI 投研新风。
 
@@ -20,6 +22,22 @@
 - 🛠️ **可运行脚本**：[`scripts/`](./scripts)（筛选 / 组合优化 / 募集跟踪 / 退出模拟 / 资本预算 / 回测可信度）
 - ✅ **单元测试**：[`tests/`](./tests)（`pytest`，覆盖脚本核心逻辑与降级路径）
 - 🔧 **自动化 CI**：[`.github/workflows/backtest.yml`](./.github/workflows/backtest.yml)（test + smoke 两段式）
+
+## 🗺️ 按目标选起点
+
+```mermaid
+flowchart LR
+    G{"你的目标"} --> P["个人投资"]
+    G --> Q["量化研究"]
+    G --> F["基金实务"]
+    G --> C["企业投资"]
+    G --> A["AI 投研"]
+    P --> P1["投资证据 第一节<br/>五个有证据的事实"] --> P2["学习路径 第 1、4 章<br/>基础理论 · 组合与风险"] --> P3["Notebook 01、03"]
+    Q --> Q1["学习路径 第 3、4 章<br/>筛选 · 组合与风险"] --> Q2["Notebook 02、03、06<br/>前视偏差 · 过拟合"] --> Q3["投资证据 第二、四节<br/>因子复现 · 十条研究纪律"]
+    F --> F1["学习路径 第 2、5 章<br/>基金设立 · 投后与退出"] --> F2["docs/ 模板<br/>设立清单 · PPM · 合伙协议"] --> F3["募集跟踪 · 退出模拟脚本"]
+    C --> C1["corporate-investment/<br/>五章 + 模板"] --> C2["资本预算脚本 · Notebook 05"]
+    A --> A1["AI 投研手册"] --> A2["投资证据 第三节"] --> A3["学习路径 第 9 章<br/>AI 投研实战"]
+```
 
 ## 🗂️ 资源总览（GitHub 开源项目）
 | # | 项目 | 简介 | 链接 |
