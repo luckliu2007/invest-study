@@ -53,3 +53,5 @@
 | [MIT 15.401 Finance Theory I](https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/) | 估值、资本预算、风险与收益 |
 | McKinsey《Valuation》（Koller 等著，读最新版） | 企业估值与价值创造的标准教材，ROIC 与增长框架的出处 |
 | [Bain：2026 年全球并购报告新闻稿](https://www.bain.com/about/media-center/press-releases/2026/global-ma-poised-to-sustain-momentum-in-2026-after-great-rebound-finds-bain--company/) | 并购市场趋势、整合与协同的最新观察 |
+| [Bessemer Venture Partners：投资备忘录原文](https://www.bvp.com/atlas?type=memo) | Shopify、ServiceTitan、Toast、Twitch 等十余份真实投资备忘的公开原文，按市场、产品、竞争、团队、风险、结论逐节展开，部分附事后写的结果复盘；写 [投决会报告](templates/ic-memo.md) 时可以对照着看 |
+| [Kahneman、Lovallo、Sibony：Before You Make That Big Decision…](https://hbr.org/2011/06/the-big-idea-before-you-make-that-big-decision)（HBR 2011-06，需订阅） | 投决会成员评审项目组建议时问的 12 个问题：利益关联、群体思维、锚定、光环效应、沉没成本、过度乐观、忽视最坏情况等 |
